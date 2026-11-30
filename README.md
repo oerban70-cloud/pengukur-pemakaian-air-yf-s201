@@ -9,7 +9,7 @@ putaran menghasilkan pulsa yang dihitung ESP32 lewat interrupt. LED hijau
 menyala selama air mengalir, dan tombol reset mengembalikan total liter ke nol.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/FxjzfRnfRuM
 
 ## Komponen
 
